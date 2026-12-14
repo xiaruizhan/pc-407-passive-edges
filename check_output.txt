@@ -1,0 +1,1 @@
+{"valid": true, "level": "A", "milestone": "L3", "score": 0.75872802734375, "objective": 0.75872802734375, "improves_record": true, "bulk_chern": -1, "message": "Exact half-space edge branch certified over 198 momentum cell(s)."}
